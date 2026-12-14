@@ -1,0 +1,126 @@
+<html>
+
+<head>
+    <title>HARON-PORTFOLIO</title>
+    
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+
+    <header>
+
+        <img src="./images/IMG-20261125-WA0042.jpg" width="200" height="200"><br>
+        <h1>EK GENERATOR EXPERTS</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="project1.html">Project 1</a>
+            <a href="project2.html">Project 2</a>
+            <a href="project3.html">Project 3</a>
+            <a href="#contact">Contact</a>
+            <a href="#feedback">Feedback</a>
+
+            <button id="darkModeBtn"> Dark Mode</button>
+
+        </nav>
+
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                 We are a professional generator installation and servicing company located in Arusha and have branches across Tanzania, committed to providing reliable power solutions.
+                Our focus is on delivering quality workmanship, dependable services, and customer satisfaction.
+                We take pride in our professionalism, experience, and commitment to keeping generators operating efficiently and safely.<br>
+
+            </p>
+        </section>
+
+
+
+        <!-- projects Go Here -->
+        <!-- project 1 -->
+        <section id="projects">
+            <h2>Projects</h2>
+
+            
+            <div class="project-card">
+                 
+
+                <img src="./images/images.jpeg" width="200" height="200" alt="project1"><br>
+                <h3>project 1 </h3>
+
+                <p> This project was build using HTML,CSS and JavaScript.
+                    It is a sysytem management.</p>
+
+                <a href="project1.html">View project </a><br>
+            </div>
+
+            <!-- project 2 -->
+            <div class="project-card">
+                <img src="./images/images (1).jpeg" width="200" height="200" alt="project2"><br>
+                <h3>project 2 </h3>
+
+                <p> This is a modern website for startup company i worked on before.</p>
+
+                <a href="project2.html">view project </a><br>
+            </div>
+
+            <!-- project 3 -->
+            <div class="project-card">
+                <img src="./images/images (2).jpeg" width="200" height="200" alt="project3"><br>
+                <h3>project 3 </h3>
+
+                <p> This website was a startup project created before.</p>
+
+                <a href="project3.html">view project </a><br>
+            </div>
+
+        </section>
+
+
+        <!-- feedback goes here -->
+        <section id="feedback">
+
+            <h2> Feedback</h2>
+
+            <p> I would love to hear your feedback on my portfolio and projects.<br>
+                Please feel free to reach out to me with any comments or suggestions.<br>
+                Your input is valuable and will help me improve my work.</p>
+
+        </section>
+
+
+        <section id="contact">
+            <h2>Contact Form</h2>
+            <form id="contact-form">
+
+
+           <form id="contact-form">
+                <input type="text" name="name" placeholder="name"><br>
+                <input type="email" name="email" placeholder="email"><br>
+                <textarea name="message" placeholder="messsage"></textarea></br>
+                <button class="btn" type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+    <footer>
+        <p> &copy;2026 Haron Kivuyo . All Rights Reserved </p>
+    </footer>
+    <script>
+        const btn = document.getElementById('darkModeBtn');
+        btn.addEventListener('click' , function() {
+            document.body.classList.toggle('dark-mode');
+            if (document.body.classList.contains('dark-mode')) {
+                btn.textContent = 'Light Mode';
+            } else {
+                btn.textContent = 'Dark Mode';
+            }
+            });
+    </script>
+</body>
+
+</html>
